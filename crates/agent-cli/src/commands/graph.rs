@@ -1,4 +1,4 @@
-use agent_core::{contain::write_private_atomic, AgentError, Result};
+use agent_core::{contain::write_user_output_atomic, AgentError, Result};
 use agent_git::GitDiscovery;
 use agent_index::GraphExportFormat;
 use agent_memory::{export_graph, RepoHandle};
@@ -26,7 +26,7 @@ pub fn execute_export(
                 path.display()
             )));
         }
-        write_private_atomic(&path, document.as_bytes())?;
+        write_user_output_atomic(&path, document.as_bytes())?;
         if json_output {
             println!(
                 "{}",
