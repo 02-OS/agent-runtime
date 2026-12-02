@@ -15,10 +15,10 @@ crates/agent-index      SQLite evidence graph, FTS5 search, approvals, and evide
 crates/agent-memory     staleness against the current diff and git-anchored facts
 crates/agent-context    budgeted context packages and multi-signal ranking
 crates/agent-skills     SKILL.toml parsing, tool allowlists, and session scopes
-crates/agent-mcp        MCP server (~40 tools across context, navigation, git, facts, and graph)
+crates/agent-mcp        MCP server (47 tools across context, navigation, git, facts, and graph)
 crates/agent-daemon     02-agentd user service and repository watcher
-crates/agent-cli        `02` command (alias `02agent`: init, index, status, context, search, symbol, deps, tests, memory, watch, unwatch, dashboard, skill, approval, evidence, connect, mcp, doctor, security)
-crates/agent-desktop    `02-desktop` local runtime status viewer
+crates/agent-cli        `02` CLI binary (packaged with `02agent` symlink alias: init, index, add, cognify, graph, status, context, search, symbol, deps, tests, memory, watch, unwatch, dashboard, skill, approval, evidence, connect, mcp, serve, gc, doctor, security)
+crates/agent-desktop    `02-desktop` consent-gated AT-SPI desktop MCP bridge (read-only window inspection; live GUI input actions are currently stubbed)
 packaging/02-agentd.service
 packaging/prepare-storage.sh
 packaging/02-agent-storage
